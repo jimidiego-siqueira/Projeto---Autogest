@@ -74,8 +74,13 @@ Campus Olinda.
 5. Execute o comando:
 
 ```bash
-npm install
+cd autogest
 ```
+```bash
+dir
+```bash
+npm.cmd install
+```bash
 
 6. Após a instalação das dependências, execute:
 
