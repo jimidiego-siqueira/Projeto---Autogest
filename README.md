@@ -85,7 +85,7 @@ npm.cmd install
 6. Após a instalação das dependências, execute:
 
 ```bash
-npm run dev
+npm.cmd run dev
 ```
 
 No Windows, caso necessário, utilize:
